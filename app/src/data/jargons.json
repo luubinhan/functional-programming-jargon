@@ -92,8 +92,8 @@
         "hof",
         "higher order function"
       ],
-      "summary": "Một function nhận vào một function khác làm argument và/hoặc trả về (return) một function.",
-      "body": "Một function nhận vào một function khác làm argument và/hoặc trả về (return) một function.\n\n```js\nconst filter = (predicate, xs) => xs.filter(predicate)\n```\n\n```js\nconst is = (type) => (x) => Object(x) instanceof type\n```\n\n```js\nfilter(is(Number), [0, '1', 2, null]) // [0, 2]\n```",
+      "summary": "Một function nhận vào một function khác làm argument và trả về một function.",
+      "body": "\n\n```js\nconst filter = (predicate, xs) => xs.filter(predicate)\n```\n\n```js\nconst is = (type) => (x) => Object(x) instanceof type\n```\n\n```js\nfilter(is(Number), [0, '1', 2, null]) // [0, 2]\n```",
       "codeBlocks": [
         {
           "lang": "js",
@@ -2323,7 +2323,7 @@
         "name": "Higher-Order Functions (HOF)",
         "category": "core-functions",
         "val": 12,
-        "summary": "Một function nhận vào một function khác làm argument và/hoặc trả về (return) một function."
+        "summary": "Một function nhận vào một function khác làm argument và trả về một function."
       },
       {
         "id": "closure",
