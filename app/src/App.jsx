@@ -165,18 +165,11 @@ export default function App() {
           <div>
             <div className="flex items-center gap-2">
               <h1 className="text-xs sm:text-sm font-bold tracking-tight">
-                FP Jargon
+                Thuật ngữ Functional Programming
               </h1>
-              <span className={`hidden md:inline-block text-[9px] uppercase tracking-wider px-1.5 py-0.2 border ${
-                isDark
-                  ? 'bg-[#1a1a19] text-[#f0f0ee]/70 border-[rgba(240,240,238,0.15)]'
-                  : 'bg-[#eaeae8] text-[#1a1a19]/70 border-[rgba(26,26,25,0.15)]'
-              }`}>
-                {meta.totalTerms} Terms
-              </span>
             </div>
             <p className="hidden sm:block text-[10px] opacity-60">
-              {meta.totalTerms} concepts · {meta.totalRelationships} relationships
+              {meta.totalTerms} khái niệm · {meta.totalRelationships} quan hệ
             </p>
           </div>
         </div>

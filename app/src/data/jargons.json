@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "FP Jargon",
+    "title": "Thuật ngữ Functional Programming",
     "subtitle": "The vocabulary of functional programming mapped into an interactive graph",
     "totalTerms": 75,
     "totalRelationships": 130,
@@ -360,12 +360,12 @@
         "nullary function",
         "lazy thunk"
       ],
-      "summary": "Một nullary function (function không nhận argument nào) gói một expression để trì hoãn việc tính toán (evaluation) cho đến khi được gọi. Thunk là cơ chế nền tảng để cài đặt lazy evaluation, trampoline và các side effect được trì hoãn.",
-      "body": "Một nullary function (function không nhận argument nào) gói một expression để trì hoãn việc tính toán (evaluation) cho đến khi được gọi. Thunk là cơ chế nền tảng để cài đặt [lazy evaluation](#lazy-evaluation), [trampoline](#trampoline) và các side effect được trì hoãn.\n\n```js\n// An eager calculation executes immediately:\n// const data = expensiveCalculation()\n\n// A thunk wraps the expression in a function, deferring execution:\nconst thunk = () => 42 * 2\n\n// The expression is only evaluated when explicitly called:\nthunk() // 84\n```\n\n__Đọc thêm__\n* [Thunk](https://en.wikipedia.org/wiki/Thunk) trên Wikipedia",
+      "summary": "Một nullary function (function không nhận argument) gói một expression để hoãn việc tính toán (evaluation) cho đến khi được gọi. Thunk là cơ chế nền tảng để xây dựng lazy evaluation, trampoline và các side effect.",
+      "body": "Một nullary function (function không nhận argument) gói một expression để hoãn việc tính toán (evaluation) cho đến khi được gọi. Thunk là cơ chế nền tảng để xây dựng [lazy evaluation](#lazy-evaluation), [trampoline](#trampoline) và các side effect.\n\n```js\n// Tính toán được thực thi ngay lặp tức:\n// const data = expensiveCalculation()\n\n// Thunk gói việc tính toán vào một hàm, hoãn việc thực thi:\nconst thunk = () => 42 * 2\n\n// Chỉ thực thi khi được gọi:\nthunk() // 84\n```\n\n__Đọc thêm__\n* [Thunk](https://en.wikipedia.org/wiki/Thunk) trên Wikipedia",
       "codeBlocks": [
         {
           "lang": "js",
-          "code": "// An eager calculation executes immediately:\n// const data = expensiveCalculation()\n\n// A thunk wraps the expression in a function, deferring execution:\nconst thunk = () => 42 * 2\n\n// The expression is only evaluated when explicitly called:\nthunk() // 84"
+          "code": "// Tính toán được thực thi ngay lặp tức:\n// const data = expensiveCalculation()\n\n// Thunk gói việc tính toán vào một hàm, hoãn việc thực thi:\nconst thunk = () => 42 * 2\n\n// Chỉ thực thi khi được gọi:\nthunk() // 84"
         }
       ],
       "furtherReading": [
@@ -2386,7 +2386,7 @@
         "name": "Thunk",
         "category": "core-functions",
         "val": 7,
-        "summary": "Một nullary function (function không nhận argument nào) gói một expression để trì hoãn việc tính toán (evaluation) cho đến khi được gọi. Thunk là cơ chế nền tảng để cài đặt lazy evaluation, trampoline và các side effect được trì hoãn."
+        "summary": "Một nullary function (function không nhận argument) gói một expression để hoãn việc tính toán (evaluation) cho đến khi được gọi. Thunk là cơ chế nền tảng để xây dựng lazy evaluation, trampoline và các side effect."
       },
       {
         "id": "algebraic-effects",

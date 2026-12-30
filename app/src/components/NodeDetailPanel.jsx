@@ -304,7 +304,7 @@ export default function NodeDetailPanel({
         {term.furtherReading && term.furtherReading.length > 0 && (
           <div className="space-y-2 pt-1">
             <h4 className="text-[10px] uppercase tracking-widest opacity-60">
-              Further Reading
+              Đọc thêm
             </h4>
             <ul className="space-y-1.5">
               {term.furtherReading.map((item, idx) => (
@@ -336,10 +336,10 @@ export default function NodeDetailPanel({
           className="flex items-center gap-1 hover:underline transition"
         >
           <ExternalLink className="w-3 h-3" />
-          <span>View Source on GitHub</span>
+          <span>Xêm trên GitHub</span>
         </a>
 
-        <span>FP Jargon</span>
+        <span>Thuật ngữ Functional Programming</span>
       </div>
     </aside>
   );
