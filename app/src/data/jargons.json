@@ -65,7 +65,7 @@
         "variadic"
       ],
       "summary": "Số lượng argument mà một function nhận vào. Xuất phát từ các từ như unary, binary, ternary, v.v.",
-      "body": "Số lượng argument mà một function nhận vào. Xuất phát từ các từ như unary, binary, ternary, v.v.\n\n```js\nconst sum = (a, b) => a + b\n// The arity of sum is 2 (binary)\nconst inc = a => a + 1\n// The arity of inc is 1 (unary)\nconst zero = () => 0\n// The arity of zero is 0 (nullary)\n```\n\n__Đọc thêm__\n\n* [Arity](https://en.wikipedia.org/wiki/Arity) trên Wikipedia",
+      "body": "\n\n```js\nconst sum = (a, b) => a + b\n// The arity of sum is 2 (binary)\nconst inc = a => a + 1\n// The arity of inc is 1 (unary)\nconst zero = () => 0\n// The arity of zero is 0 (nullary)\n```\n\n__Đọc thêm__\n\n* [Arity](https://en.wikipedia.org/wiki/Arity) trên Wikipedia",
       "codeBlocks": [
         {
           "lang": "js",
