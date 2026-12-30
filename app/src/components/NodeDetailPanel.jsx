@@ -336,7 +336,7 @@ export default function NodeDetailPanel({
           className="flex items-center gap-1 hover:underline transition"
         >
           <ExternalLink className="w-3 h-3" />
-          <span>Xêm trên GitHub</span>
+          <span>Xem trên GitHub</span>
         </a>
 
         <span>Thuật ngữ Functional Programming</span>
