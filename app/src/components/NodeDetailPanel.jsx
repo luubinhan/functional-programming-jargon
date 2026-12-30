@@ -217,7 +217,7 @@ export default function NodeDetailPanel({
         }`}>
           <h4 className="text-[10px] uppercase tracking-widest mb-1.5 flex items-center gap-1.5 opacity-60">
             <BookOpen className="w-3 h-3" />
-            <span>Definition</span>
+            <span>Định nghĩa</span>
           </h4>
           <p className="text-xs leading-relaxed prose-selectable font-normal">
             {term.summary}
@@ -227,7 +227,7 @@ export default function NodeDetailPanel({
         {/* Interleaved Explanation & Code Examples */}
         <div className="space-y-3 pt-1" onClick={handleContentClick}>
           <h4 className="text-[10px] uppercase tracking-widest opacity-60 flex items-center justify-between">
-            <span>Explanation & Examples</span>
+            <span>Ví dụ</span>
             {term.codeBlocks?.length > 0 && (
               <span className="text-[10px] opacity-70">
                 {term.codeBlocks.length} code {term.codeBlocks.length === 1 ? 'block' : 'blocks'}
@@ -267,7 +267,7 @@ export default function NodeDetailPanel({
           }`}>
             <h4 className="text-[10px] uppercase tracking-widest flex items-center gap-1.5 opacity-60">
               <GitFork className="w-3 h-3" />
-              <span>Connected Concepts ({term.relatedIds.length})</span>
+              <span>Khái niệm liên quan ({term.relatedIds.length})</span>
             </h4>
             <div className="flex flex-wrap gap-1.5">
               {term.relatedIds.map(relId => {
