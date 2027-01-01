@@ -1,52 +1,52 @@
 {
   "meta": {
     "title": "Thuật ngữ Functional Programming",
-    "subtitle": "The vocabulary of functional programming mapped into an interactive graph",
+    "subtitle": "Bộ thuật ngữ Functional Programming bằng tiếng Việt cho lập trình viên frontend",
     "totalTerms": 75,
     "totalRelationships": 130,
     "sourceRepo": "https://github.com/hemanth/functional-programming-jargon",
-    "originalAuthor": "Hemanth HM"
+    "originalAuthor": "Hemanth HM, việt hóa bởi Lưu Bình An"
   },
   "categories": {
     "core-functions": {
       "id": "core-functions",
       "name": "Core Functions",
-      "description": "First-class citizen, closure, predicate và các khối xây dựng nền tảng của functional programming.",
+      "description": "Các hàm và khái niệm nền tảng của functional programming.",
       "color": "#3b82f6",
       "accent": "text-blue-500 bg-blue-500/10 border-blue-500/30"
     },
     "composition": {
       "id": "composition",
       "name": "Composition & Flow",
-      "description": "Chaining, currying, partial application và các execution pipeline.",
+      "description": "Kết hợp các function bằng chaining, currying, partial application và xây dựng execution pipeline.",
       "color": "#10b981",
       "accent": "text-emerald-500 bg-emerald-500/10 border-emerald-500/30"
     },
     "purity-state": {
       "id": "purity-state",
       "name": "Purity & Reasoning",
-      "description": "Referential transparency, tính tất định (determinism), side effect và chứng minh bằng equational reasoning.",
+      "description": "",
       "color": "#f59e0b",
       "accent": "text-amber-500 bg-amber-500/10 border-amber-500/30"
     },
     "category-morphisms": {
       "id": "category-morphisms",
       "name": "Category & Morphisms",
-      "description": "Các ánh xạ trừu tượng, homomorphism, isomorphism và các phép fold/unfold đệ quy.",
+      "description": "Ví dụ homomorphism, isomorphism và các phép fold/unfold đệ quy.",
       "color": "#a855f7",
       "accent": "text-purple-500 bg-purple-500/10 border-purple-500/30"
     },
     "algebraic-structures": {
       "id": "algebraic-structures",
       "name": "Algebraic Structures",
-      "description": "Functor, Monad, Monoid, Semigroup và các tiêu chuẩn Fantasy Land.",
+      "description": "Ví dụ Functor, Monad, Monoid, Semigroup và các tiêu chuẩn Fantasy Land.",
       "color": "#ec4899",
       "accent": "text-pink-500 bg-pink-500/10 border-pink-500/30"
     },
     "types-data": {
       "id": "types-data",
       "name": "Types & Data Modeling",
-      "description": "Algebraic data type, Option/Maybe, Lens và Type Signature.",
+      "description": "Các mô hình dữ liệu và kiểu như algebraic data type, Option/Maybe, Lens và Type Signature.",
       "color": "#06b6d4",
       "accent": "text-cyan-500 bg-cyan-500/10 border-cyan-500/30"
     }
@@ -65,7 +65,7 @@
         "variadic"
       ],
       "summary": "Số lượng argument mà một function nhận vào. Xuất phát từ các từ như unary, binary, ternary, v.v.",
-      "body": "Số lượng argument mà một function nhận vào. Xuất phát từ các từ như unary, binary, ternary, v.v.\n\n```js\nconst sum = (a, b) => a + b\n// The arity of sum is 2 (binary)\nconst inc = a => a + 1\n// The arity of inc is 1 (unary)\nconst zero = () => 0\n// The arity of zero is 0 (nullary)\n```\n\n__Đọc thêm__\n\n* [Arity](https://en.wikipedia.org/wiki/Arity) trên Wikipedia",
+      "body": "\n\n```js\nconst sum = (a, b) => a + b\n// The arity of sum is 2 (binary)\nconst inc = a => a + 1\n// The arity of inc is 1 (unary)\nconst zero = () => 0\n// The arity of zero is 0 (nullary)\n```\n\n__Đọc thêm__\n\n* [Arity](https://en.wikipedia.org/wiki/Arity) trên Wikipedia",
       "codeBlocks": [
         {
           "lang": "js",
@@ -92,8 +92,8 @@
         "hof",
         "higher order function"
       ],
-      "summary": "Một function nhận vào một function khác làm argument và/hoặc trả về (return) một function.",
-      "body": "Một function nhận vào một function khác làm argument và/hoặc trả về (return) một function.\n\n```js\nconst filter = (predicate, xs) => xs.filter(predicate)\n```\n\n```js\nconst is = (type) => (x) => Object(x) instanceof type\n```\n\n```js\nfilter(is(Number), [0, '1', 2, null]) // [0, 2]\n```",
+      "summary": "Một function nhận vào một function khác làm argument và trả về một function.",
+      "body": "\n\n```js\nconst filter = (predicate, xs) => xs.filter(predicate)\n```\n\n```js\nconst is = (type) => (x) => Object(x) instanceof type\n```\n\n```js\nfilter(is(Number), [0, '1', 2, null]) // [0, 2]\n```",
       "codeBlocks": [
         {
           "lang": "js",
